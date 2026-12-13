@@ -1,0 +1,272 @@
+/* ================= СТРАНИЦА РЕГИСТРАЦИИ ================= */
+
+.registration-page {
+    min-height: calc(100vh - var(--header-h));
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+
+    background: #FFFFFF;
+}
+
+
+/* ================= КАРТОЧКА ================= */
+
+.registration-card {
+    width: 100%;
+    max-width: 360px;
+
+    padding: 28px 24px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #EAEAEA;
+    border-radius: 7px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.025);
+}
+
+
+/* ================= ЗАГОЛОВОК ================= */
+
+.registration-title {
+    margin: 0 0 24px;
+
+    font-size: 22px;
+    font-weight: 500;
+}
+
+
+/* ================= ФОРМА ================= */
+
+#registrationForm {
+    display: block;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+
+    font-size: 12px;
+    font-weight: 400;
+}
+
+
+/* ================= INPUT ================= */
+
+.form-group input {
+    width: 100%;
+    height: 40px;
+
+    padding: 0 11px;
+
+    box-sizing: border-box;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+
+    color: #333333;
+
+    background: #FFFFFF;
+
+    border: 1px solid #DEDEDE;
+    border-radius: 5px;
+
+    outline: none;
+
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #B8B8B8;
+}
+
+.form-group input:focus {
+    border-color: #D33479;
+}
+
+
+/* ================= ПАРОЛЬ ================= */
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    padding-right: 40px;
+}
+
+.password-toggle {
+    position: absolute;
+
+    top: 50%;
+    right: 10px;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    color: #888888;
+
+    cursor: pointer;
+}
+
+.password-toggle:hover {
+    color: #D33479;
+}
+
+
+/* ================= ПОДСКАЗКА ================= */
+
+.password-hint {
+    margin-top: 6px;
+
+    font-size: 10px;
+    line-height: 1.5;
+
+    color: #A0A0A0;
+}
+
+
+/* ================= ОШИБКА ПАРОЛЯ ================= */
+
+.field-error {
+    display: block;
+
+    margin-top: 6px;
+
+    font-size: 10px;
+    line-height: 1.4;
+
+    color: #D33479;
+}
+
+.field-error[hidden] {
+    display: none;
+}
+
+/* Поле с ошибкой */
+
+.form-group input.invalid {
+    border-color: #E6A3B8;
+    background: #FFF5F7;
+}
+
+.form-group input.invalid:focus {
+    border-color: #D33479;
+}
+
+
+/* ================= ОБЩАЯ ОШИБКА ================= */
+
+.registration-error {
+    margin-bottom: 15px;
+    padding: 10px 12px;
+
+    border: 1px solid #F3D3DE;
+    border-radius: 5px;
+
+    background: #FFF1F5;
+    color: #C14C72;
+
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.registration-error[hidden] {
+    display: none;
+}
+
+
+/* ================= КНОПКА ================= */
+
+#registrationButton {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 44px;
+
+    margin-top: 24px;
+    padding: 0 12px;
+
+    box-sizing: border-box;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #D33479;
+    color: #FFFFFF;
+
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+#registrationButton:hover {
+    background: #BD2567;
+}
+
+#registrationButton:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+
+/* ================= ВХОД ================= */
+
+.registration-footer {
+    margin-top: 25px;
+
+    text-align: center;
+
+    font-size: 11px;
+    color: #888888;
+}
+
+.registration-footer a {
+    color: #D33479;
+    text-decoration: none;
+}
+
+.registration-footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================= АДАПТИВ ================= */
+
+@media (max-width: 480px) {
+
+    .registration-card {
+        padding: 24px 20px;
+    }
+
+    .registration-title {
+        font-size: 20px;
+    }
+
+}
